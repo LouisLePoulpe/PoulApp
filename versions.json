@@ -2,93 +2,111 @@
  "format": 1,
  "apps": {
   "plan": {
-   "version": "1.8.0",
-   "news": "Les catégories sont les mêmes que dans PoulPoints.",
+   "version": "1.8.1",
+   "news": "PoulPicto, l’appli de notes, s’installe depuis la famille Poulp.",
    "android": [
     {
      "package": "org.poulapp.poulplan",
-     "code": 35,
-     "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.8.0/PoulPlan-1.8.0.apk",
-     "sha256": "058788a063629452621bfb90247e0d380e7df807b77f86f85af748055a4526d7",
-     "size": 29136415
+     "code": 36,
+     "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.8.1/PoulPlan-1.8.1.apk",
+     "sha256": "7a8ed36d721887d1e29b5e9ef20a2c7abdf8de0d6795e3b700b8f30325b6b470",
+     "size": 29201991
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.8.0/PoulPlan-1.8.0-linux-x86_64.tar.gz",
-    "sha256": "0f4f533371cbec07f54079c5f6fb9440e4273085f38752e92938ca105bee17fe",
-    "size": 15107464
+    "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.8.1/PoulPlan-1.8.1-linux-x86_64.tar.gz",
+    "sha256": "f0faccf91337757b7c22ddf1fcd6e2efc1d93204c51b4a89ce5f7be19448807a",
+    "size": 15161840
    }
   },
   "points": {
-   "version": "0.12.0",
-   "news": "Les projets deviennent des catégories, les mêmes que dans PoulPlan.",
+   "version": "0.12.1",
+   "news": "PoulPicto, l’appli de notes, s’installe depuis la famille Poulp.",
    "android": [
     {
      "package": "org.poulapp.poulpoints",
-     "code": 34,
-     "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.12.0/PoulPoints-0.12.0.apk",
-     "sha256": "7b174f6c744e8c59ab2afed68f523a974aa0cfd1d970c0c8e96d8d53751d118b",
+     "code": 35,
+     "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.12.1/PoulPoints-0.12.1.apk",
+     "sha256": "cf37cdb5680359ff925e7f3a0ab10f539f5fa83f6587032992cafe775f0d7548",
      "size": 21735192
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.12.0/PoulPoints-0.12.0-linux-x86_64.tar.gz",
-    "sha256": "44f8ab20a890782b1d22479b534f0e32796a3135ce38df9d9a10fd5270edbf5b",
-    "size": 11705120
+    "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.12.1/PoulPoints-0.12.1-linux-x86_64.tar.gz",
+    "sha256": "07e4aede69c0bbd9b4f5ec092e09abe410e4b2083f701982194b4a1b7e8a6b59",
+    "size": 11728738
    }
   },
   "pitance": {
-   "version": "1.2.0",
-   "news": "Installer et mettre à jour les applis depuis la famille Poulp.",
+   "version": "1.2.1",
+   "news": "PoulPicto, l’appli de notes, s’installe depuis la famille Poulp.",
    "android": [
     {
      "package": "fr.poulpitance.app",
-     "code": 16,
-     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPitance-1.2.0/PoulPitance-1.2.0.apk",
-     "sha256": "614650c93263e12412e3b31ac9910173f81f72ff2201038c4988c30bbcc4cb51",
-     "size": 25407940
+     "code": 17,
+     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPitance-1.2.1/PoulPitance-1.2.1.apk",
+     "sha256": "7bda60e67af8c1343d44421ba33f5b4cadb6b41e8fda757bcbb58c70e605a8c8",
+     "size": 25407976
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPitance-1.2.0/PoulPitance-1.2.0-linux-x86_64.tar.gz",
-    "sha256": "0aa60375581631dafe30177d2c5e2f6ebb9c3e1d43ccc5c8b5d01a2b106effb1",
-    "size": 13359091
+    "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPitance-1.2.1/PoulPitance-1.2.1-linux-x86_64.tar.gz",
+    "sha256": "4e44802276e905b9f4900c636d649501a8140fcf10daa5c68eee2f6564367790",
+    "size": 13369482
    }
   },
   "pecule": {
-   "version": "2.4.0",
-   "news": "Installer et mettre à jour les applis depuis la famille Poulp.",
+   "version": "2.4.1",
+   "news": "PoulPicto, l’appli de notes, s’installe depuis la famille Poulp.",
    "android": [
     {
      "package": "fr.louislepoulpe.mescomptes",
-     "code": 20400,
-     "url": "https://github.com/LouisLePoulpe/mes-comptes/releases/download/v2.4.0/Poulpecule-2.4.0.apk",
-     "sha256": "3e4ae2083f8f1e69a49a261787ee31801f78f398cf381f2b392579606c3a4e8d",
-     "size": 4617010
+     "code": 20401,
+     "url": "https://github.com/LouisLePoulpe/mes-comptes/releases/download/v2.4.1/Poulpecule-2.4.1.apk",
+     "sha256": "5c695e7f6823520fa653acb26e01146bbb7fce9fbe8b7c063cc2a5784871f983",
+     "size": 4619614
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/mes-comptes/releases/download/v2.4.0/PoulPecule-2.4.0-linux-x86_64.tar.gz",
-    "sha256": "5588ed8c9c8ae8cd5cf8041cb148774e8bb25bfb5ae8c8e6fc5e4b0f9daabf38",
-    "size": 1832381
+    "url": "https://github.com/LouisLePoulpe/mes-comptes/releases/download/v2.4.1/PoulPecule-2.4.1-linux-x86_64.tar.gz",
+    "sha256": "0e9d39eea5d7db6c6290db894371908e95fbeb2cc31d7d521133cf3d4ea9debd",
+    "size": 1869420
+   }
+  },
+  "picto": {
+   "version": "0.1.0",
+   "news": "Première version : écrire au clavier, dessiner au stylet.",
+   "android": [
+    {
+     "package": "org.poulapp.poulpicto",
+     "code": 1,
+     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.1.0/PoulPicto-0.1.0.apk",
+     "sha256": "b15dd5e4c71b8d79b35c2a5e3b7b21eafc289b76a8fd8f205e1fca8af5dd4e87",
+     "size": 34067370
+    }
+   ],
+   "linux": {
+    "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.1.0/PoulPicto-0.1.0-linux-x86_64.tar.gz",
+    "sha256": "1c1bc993a1fd85483fb24885b2dcbd9581c82172896d4727045cc0f3a0f96de3",
+    "size": 18050247
    }
   },
   "pause": {
-   "version": "4.1.0",
-   "news": "Ouvrir l’installation des autres applis depuis la famille Poulp.",
+   "version": "4.1.1",
+   "news": "PoulPicto, l’appli de notes, s’installe depuis la famille Poulp.",
    "android": [
     {
      "package": "fr.louis.focus",
-     "code": 15,
-     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPause-4.1.0/PoulPause-4.1.0.apk",
-     "sha256": "fcad7379672e7b34942b6203a2e170759e5bfcea66ff157ac97a0987f131b7e3",
+     "code": 16,
+     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPause-4.1.1/PoulPause-4.1.1.apk",
+     "sha256": "1f97a835d56a49847a5c0be87c2362cad6b882a1b0db176fc392beec11b4b5e7",
      "size": 358491
     },
     {
      "package": "fr.louis.focus.debug",
-     "code": 15,
-     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPause-4.1.0/PoulPause-4.1.0-telephone.apk",
-     "sha256": "61cfae7151ebe2d004541ce469b7dbf551eba04def3350c0bd2e3d5c6a67a16e",
+     "code": 16,
+     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPause-4.1.1/PoulPause-4.1.1-telephone.apk",
+     "sha256": "59e81a5118af4e79ac457fe4799a7abe2fe148945669e0e1fd51d1fcc4e7b6db",
      "size": 362587
     }
    ]
