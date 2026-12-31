@@ -1,0 +1,97 @@
+{
+ "format": 1,
+ "apps": {
+  "plan": {
+   "version": "1.7.0",
+   "news": "Installer et mettre à jour les applis depuis la famille Poulp.",
+   "android": [
+    {
+     "package": "org.poulapp.poulplan",
+     "code": 34,
+     "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.7.0/PoulPlan-1.7.0.apk",
+     "sha256": "2dae82793dc8faae85326ba579e6e6e176fa243dc2fe3a2a0aaf58ed44444bb1",
+     "size": 29136415
+    }
+   ],
+   "linux": {
+    "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.7.0/PoulPlan-1.7.0-linux-x86_64.tar.gz",
+    "sha256": "6cd51dbee7d74ae5798cc7f14591b5ddd51aa67d2994be9209e80afad284efc6",
+    "size": 15103940
+   }
+  },
+  "points": {
+   "version": "0.10.0",
+   "news": "Installer et mettre à jour les applis depuis la famille Poulp.",
+   "android": [
+    {
+     "package": "org.poulapp.poulpoints",
+     "code": 32,
+     "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.10.0/PoulPoints-0.10.0.apk",
+     "sha256": "27a2d1c7434143db1dcbdd292d2e65392ca60458d11805505b97fb46970e34c6",
+     "size": 21604120
+    }
+   ],
+   "linux": {
+    "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.10.0/PoulPoints-0.10.0-linux-x86_64.tar.gz",
+    "sha256": "affd9417e9f2ade30487a974389c4dc306e4bff164eccecf81b720a3833aa832",
+    "size": 11679969
+   }
+  },
+  "pitance": {
+   "version": "1.2.0",
+   "news": "Installer et mettre à jour les applis depuis la famille Poulp.",
+   "android": [
+    {
+     "package": "fr.poulpitance.app",
+     "code": 16,
+     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPitance-1.2.0/PoulPitance-1.2.0.apk",
+     "sha256": "614650c93263e12412e3b31ac9910173f81f72ff2201038c4988c30bbcc4cb51",
+     "size": 25407940
+    }
+   ],
+   "linux": {
+    "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPitance-1.2.0/PoulPitance-1.2.0-linux-x86_64.tar.gz",
+    "sha256": "0aa60375581631dafe30177d2c5e2f6ebb9c3e1d43ccc5c8b5d01a2b106effb1",
+    "size": 13359091
+   }
+  },
+  "pecule": {
+   "version": "2.4.0",
+   "news": "Installer et mettre à jour les applis depuis la famille Poulp.",
+   "android": [
+    {
+     "package": "fr.louislepoulpe.mescomptes",
+     "code": 20400,
+     "url": "https://github.com/LouisLePoulpe/mes-comptes/releases/download/v2.4.0/Poulpecule-2.4.0.apk",
+     "sha256": "3e4ae2083f8f1e69a49a261787ee31801f78f398cf381f2b392579606c3a4e8d",
+     "size": 4617010
+    }
+   ],
+   "linux": {
+    "url": "https://github.com/LouisLePoulpe/mes-comptes/releases/download/v2.4.0/PoulPecule-2.4.0-linux-x86_64.tar.gz",
+    "sha256": "5588ed8c9c8ae8cd5cf8041cb148774e8bb25bfb5ae8c8e6fc5e4b0f9daabf38",
+    "size": 1832381
+   }
+  },
+  "pause": {
+   "version": "4.1.0",
+   "news": "Ouvrir l’installation des autres applis depuis la famille Poulp.",
+   "android": [
+    {
+     "package": "fr.louis.focus",
+     "code": 15,
+     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPause-4.1.0/PoulPause-4.1.0.apk",
+     "sha256": "fcad7379672e7b34942b6203a2e170759e5bfcea66ff157ac97a0987f131b7e3",
+     "size": 358491
+    },
+    {
+     "package": "fr.louis.focus.debug",
+     "code": 15,
+     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPause-4.1.0/PoulPause-4.1.0-telephone.apk",
+     "sha256": "61cfae7151ebe2d004541ce469b7dbf551eba04def3350c0bd2e3d5c6a67a16e",
+     "size": 362587
+    }
+   ]
+  }
+ }
+}
