@@ -14,7 +14,7 @@ applis lisent, et les fichiers des applis qui n'ont pas de dépôt public.
 | Appli | Version | Android | PC Linux |
 | --- | --- | --- | --- |
 | **PoulPlan** · Mon agenda | 1.7.0 | [APK](https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.7.0/PoulPlan-1.7.0.apk) (29 Mo) | [archive](https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.7.0/PoulPlan-1.7.0-linux-x86_64.tar.gz) (15 Mo) |
-| **PoulPoints** · Mes tâches | 0.10.0 | [APK](https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.10.0/PoulPoints-0.10.0.apk) (22 Mo) | [archive](https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.10.0/PoulPoints-0.10.0-linux-x86_64.tar.gz) (12 Mo) |
+| **PoulPoints** · Mes tâches | 0.11.0 | [APK](https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.11.0/PoulPoints-0.11.0.apk) (22 Mo) | [archive](https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.11.0/PoulPoints-0.11.0-linux-x86_64.tar.gz) (12 Mo) |
 | **PoulPitance** · Repas et courses | 1.2.0 | [APK](https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPitance-1.2.0/PoulPitance-1.2.0.apk) (25 Mo) | [archive](https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPitance-1.2.0/PoulPitance-1.2.0-linux-x86_64.tar.gz) (13 Mo) |
 | **PoulPécule** · Mes comptes | 2.4.0 | [APK](https://github.com/LouisLePoulpe/mes-comptes/releases/download/v2.4.0/Poulpecule-2.4.0.apk) (5 Mo) | [archive](https://github.com/LouisLePoulpe/mes-comptes/releases/download/v2.4.0/PoulPecule-2.4.0-linux-x86_64.tar.gz) (2 Mo) |
 | **PoulPause** · Mes limites | 4.1.0 | [APK](https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPause-4.1.0/PoulPause-4.1.0.apk) (0,4 Mo) | — |

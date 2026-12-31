@@ -20,21 +20,21 @@
    }
   },
   "points": {
-   "version": "0.10.0",
-   "news": "Installer et mettre à jour les applis depuis la famille Poulp.",
+   "version": "0.11.0",
+   "news": "Choisir la couleur de chaque projet.",
    "android": [
     {
      "package": "org.poulapp.poulpoints",
-     "code": 32,
-     "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.10.0/PoulPoints-0.10.0.apk",
-     "sha256": "27a2d1c7434143db1dcbdd292d2e65392ca60458d11805505b97fb46970e34c6",
+     "code": 33,
+     "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.11.0/PoulPoints-0.11.0.apk",
+     "sha256": "62277bdfbdcec9d1b6b288a63e7b790401b5d94336c378b478a03a25c6774b76",
      "size": 21604120
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.10.0/PoulPoints-0.10.0-linux-x86_64.tar.gz",
-    "sha256": "affd9417e9f2ade30487a974389c4dc306e4bff164eccecf81b720a3833aa832",
-    "size": 11679969
+    "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.11.0/PoulPoints-0.11.0-linux-x86_64.tar.gz",
+    "sha256": "04e702c8a4a64bd8633ab9d75d3717e8af8daad37557afc66e0a27c1a4fb379c",
+    "size": 11686500
    }
   },
   "pitance": {
