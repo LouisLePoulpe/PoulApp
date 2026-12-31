@@ -2,39 +2,39 @@
  "format": 1,
  "apps": {
   "plan": {
-   "version": "1.7.0",
-   "news": "Installer et mettre à jour les applis depuis la famille Poulp.",
+   "version": "1.8.0",
+   "news": "Les catégories sont les mêmes que dans PoulPoints.",
    "android": [
     {
      "package": "org.poulapp.poulplan",
-     "code": 34,
-     "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.7.0/PoulPlan-1.7.0.apk",
-     "sha256": "2dae82793dc8faae85326ba579e6e6e176fa243dc2fe3a2a0aaf58ed44444bb1",
+     "code": 35,
+     "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.8.0/PoulPlan-1.8.0.apk",
+     "sha256": "058788a063629452621bfb90247e0d380e7df807b77f86f85af748055a4526d7",
      "size": 29136415
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.7.0/PoulPlan-1.7.0-linux-x86_64.tar.gz",
-    "sha256": "6cd51dbee7d74ae5798cc7f14591b5ddd51aa67d2994be9209e80afad284efc6",
-    "size": 15103940
+    "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.8.0/PoulPlan-1.8.0-linux-x86_64.tar.gz",
+    "sha256": "0f4f533371cbec07f54079c5f6fb9440e4273085f38752e92938ca105bee17fe",
+    "size": 15107464
    }
   },
   "points": {
-   "version": "0.11.0",
-   "news": "Choisir la couleur de chaque projet.",
+   "version": "0.12.0",
+   "news": "Les projets deviennent des catégories, les mêmes que dans PoulPlan.",
    "android": [
     {
      "package": "org.poulapp.poulpoints",
-     "code": 33,
-     "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.11.0/PoulPoints-0.11.0.apk",
-     "sha256": "62277bdfbdcec9d1b6b288a63e7b790401b5d94336c378b478a03a25c6774b76",
-     "size": 21604120
+     "code": 34,
+     "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.12.0/PoulPoints-0.12.0.apk",
+     "sha256": "7b174f6c744e8c59ab2afed68f523a974aa0cfd1d970c0c8e96d8d53751d118b",
+     "size": 21735192
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.11.0/PoulPoints-0.11.0-linux-x86_64.tar.gz",
-    "sha256": "04e702c8a4a64bd8633ab9d75d3717e8af8daad37557afc66e0a27c1a4fb379c",
-    "size": 11686500
+    "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.12.0/PoulPoints-0.12.0-linux-x86_64.tar.gz",
+    "sha256": "44f8ab20a890782b1d22479b534f0e32796a3135ce38df9d9a10fd5270edbf5b",
+    "size": 11705120
    }
   },
   "pitance": {
