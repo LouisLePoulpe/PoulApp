@@ -74,21 +74,21 @@
    }
   },
   "picto": {
-   "version": "0.3.2",
-   "news": "Quand le téléphone bloque une installation, l’appli dit pourquoi et quoi faire.",
+   "version": "0.4.0",
+   "news": "Des notes partagées, à lire, écrire et dessiner à plusieurs ; au clavier, le curseur reste au milieu de l’écran.",
    "android": [
     {
      "package": "org.poulapp.poulpicto",
-     "code": 5,
-     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.3.2/PoulPicto-0.3.2.apk",
-     "sha256": "bb6d64fcf0ee26a495ecddba59131f8c50338d336998f806077082ad4a165dea",
-     "size": 34329698
+     "code": 6,
+     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.4.0/PoulPicto-0.4.0.apk",
+     "sha256": "512dddc45c60e81b2a228f4f2719d1c07ae6f239f06b1ac073c5decca50a9008",
+     "size": 34460770
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.3.2/PoulPicto-0.3.2-linux-x86_64.tar.gz",
-    "sha256": "354b8003736a4ed5eb0896ebcdbba587dec1efd18757e1d02f928f02661a6af5",
-    "size": 18157993
+    "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.4.0/PoulPicto-0.4.0-linux-x86_64.tar.gz",
+    "sha256": "5e83960148696c526f823ea74d779d786c5ca48e791fd8c6a503a5dee1321e30",
+    "size": 18220565
    }
   },
   "pause": {
