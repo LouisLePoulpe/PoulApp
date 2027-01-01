@@ -2,93 +2,93 @@
  "format": 1,
  "apps": {
   "plan": {
-   "version": "1.9.1",
-   "news": "Sur PC, le compte se reprend d’une autre appli de la famille.",
+   "version": "1.9.2",
+   "news": "Sur PC, le logo s’affiche dans la barre des tâches et le compte se reprend d’une autre appli. Rien ne change sur Android.",
    "android": [
     {
      "package": "org.poulapp.poulplan",
-     "code": 38,
-     "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.9.1/PoulPlan-1.9.1.apk",
-     "sha256": "8b602d291f8b1b1d1ce0dbfc11a8948bf4f40f2219430c71f935264816cacdf1",
+     "code": 39,
+     "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.9.2/PoulPlan-1.9.2.apk",
+     "sha256": "3bacd061a2e34c017c1170f88d422b396929fe298c0a6e685b9b7e7d0a24c486",
      "size": 29201991
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.9.1/PoulPlan-1.9.1-linux-x86_64.tar.gz",
-    "sha256": "17f23e880c1b1e64878c581c15badb81c7767d23e11238744af0cfbc8faea37c",
-    "size": 15185765
+    "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.9.2/PoulPlan-1.9.2-linux-x86_64.tar.gz",
+    "sha256": "817ce31894f1f28bbd1ac1a842fe75c50ba432b9258f1f9a24c7e71b99d5bed9",
+    "size": 15185584
    }
   },
   "points": {
-   "version": "0.13.1",
-   "news": "Sur PC, le compte se reprend d’une autre appli de la famille.",
+   "version": "0.13.2",
+   "news": "Sur PC, le logo s’affiche dans la barre des tâches et le compte se reprend d’une autre appli. Rien ne change sur Android.",
    "android": [
     {
      "package": "org.poulapp.poulpoints",
-     "code": 37,
-     "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.13.1/PoulPoints-0.13.1.apk",
-     "sha256": "ed57865787b23590d9ab92e62d1212ea0c1fb079089dcecc0a48989b265694ce",
+     "code": 38,
+     "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.13.2/PoulPoints-0.13.2.apk",
+     "sha256": "658487acbad7343e4ba573b89296d347e924a9687e49a0e72146790e09544f88",
      "size": 21735192
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.13.1/PoulPoints-0.13.1-linux-x86_64.tar.gz",
-    "sha256": "ba69d0faff9bfc70f81d42eeebaa77c12619f04ca09bb67f71fe39fb7bf78311",
-    "size": 11744724
+    "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.13.2/PoulPoints-0.13.2-linux-x86_64.tar.gz",
+    "sha256": "ce8bc821477008a7d5194277b9f1e25ffd71a63e0e94ecf0ff3c44c61aa61119",
+    "size": 11744996
    }
   },
   "pitance": {
-   "version": "1.2.3",
-   "news": "Sur PC, le compte se reprend d’une autre appli de la famille.",
+   "version": "1.2.4",
+   "news": "Sur PC, le logo s’affiche dans la barre des tâches et le compte se reprend d’une autre appli. Rien ne change sur Android.",
    "android": [
     {
      "package": "fr.poulpitance.app",
-     "code": 19,
-     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPitance-1.2.3/PoulPitance-1.2.3.apk",
-     "sha256": "50b37a630cd0a9f3d619d71a1b9950b9a0c51b6a0460c8b961288b45bff09d24",
-     "size": 25407980
+     "code": 20,
+     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPitance-1.2.4/PoulPitance-1.2.4.apk",
+     "sha256": "e2876a486648d03089a2f4c1ef12b9c06eefcf1337604f892164340ae1e0fe72",
+     "size": 25407976
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPitance-1.2.3/PoulPitance-1.2.3-linux-x86_64.tar.gz",
-    "sha256": "c8f95d5c7435489512be5e23d0b54e09f293729d49c3c510f6a493593d55bf68",
-    "size": 13375556
+    "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPitance-1.2.4/PoulPitance-1.2.4-linux-x86_64.tar.gz",
+    "sha256": "acc302a640a6f86d6f3d7141e8ec413a8204d70cee08e2486caf320bd58c8b00",
+    "size": 13375910
    }
   },
   "pecule": {
-   "version": "2.4.3",
-   "news": "Sur PC, le compte se reprend d’une autre appli de la famille.",
+   "version": "2.4.4",
+   "news": "Sur PC, le logo s’affiche dans la barre des tâches et le compte se reprend d’une autre appli. Rien ne change sur Android.",
    "android": [
     {
      "package": "fr.louislepoulpe.mescomptes",
-     "code": 20403,
-     "url": "https://github.com/LouisLePoulpe/mes-comptes/releases/download/v2.4.3/Poulpecule-2.4.3.apk",
-     "sha256": "aaf9d024a74e95effd4d27138c2c6009cd52597642956ef6be1771b44b111eb6",
-     "size": 4619682
+     "code": 20404,
+     "url": "https://github.com/LouisLePoulpe/mes-comptes/releases/download/v2.4.4/Poulpecule-2.4.4.apk",
+     "sha256": "88b7af21b134d7d5a778dc487a6daebf71b8a42cb37e2dcf9fc54b311444fc6e",
+     "size": 4619686
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/mes-comptes/releases/download/v2.4.3/PoulPecule-2.4.3-linux-x86_64.tar.gz",
-    "sha256": "725b96ae2f488ef7e52a0fde283fd978f4e53bc51152eb681e38de67685dadff",
-    "size": 1870024
+    "url": "https://github.com/LouisLePoulpe/mes-comptes/releases/download/v2.4.4/PoulPecule-2.4.4-linux-x86_64.tar.gz",
+    "sha256": "f1d76021e7268ecc3e9e309ff07b3c7636299c826b145257852de24366166e33",
+    "size": 1869775
    }
   },
   "picto": {
-   "version": "0.3.0",
-   "news": "Les formes tracées à la main deviennent nettes, et deux formes se relient par une flèche qui les suit ; sur téléphone, les dessins se voient en écrivant.",
+   "version": "0.3.1",
+   "news": "Les formes tracées à la main deviennent nettes et se relient par des flèches qui les suivent ; sur PC, le logo s’affiche dans la barre des tâches.",
    "android": [
     {
      "package": "org.poulapp.poulpicto",
-     "code": 3,
-     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.3.0/PoulPicto-0.3.0.apk",
-     "sha256": "94736d736c801ad31331db0bae0de363bdb3a7f13f901e9500ff8fc83ed2d010",
+     "code": 4,
+     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.3.1/PoulPicto-0.3.1.apk",
+     "sha256": "420c7f913cb749e1ef6bf864122c9d2306de5f39012b7412140696db31d52d43",
      "size": 34329546
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.3.0/PoulPicto-0.3.0-linux-x86_64.tar.gz",
-    "sha256": "a1a15500c868b84aea89d0b4cb053fdf076723754ab0d15ac0ae884db33505a3",
-    "size": 18145770
+    "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.3.1/PoulPicto-0.3.1-linux-x86_64.tar.gz",
+    "sha256": "039b7df3090e294d6cb6708fa6e3bc5c10c91f29c74872200226a4df42b648dc",
+    "size": 18145996
    }
   },
   "pause": {
