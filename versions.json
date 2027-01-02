@@ -2,39 +2,39 @@
  "format": 1,
  "apps": {
   "plan": {
-   "version": "1.10.0",
-   "news": "Une tâche terminée reste dans l’agenda, barrée et plus claire.",
+   "version": "1.10.1",
+   "news": "Sur Android, le nouveau poulpe aussi dans les notifications.",
    "android": [
     {
      "package": "org.poulapp.poulplan",
-     "code": 40,
-     "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.10.0/PoulPlan-1.10.0.apk",
-     "sha256": "c6fa67d7fa9628c79748c4d9530067825dcdf6997eba05d7d5c7bdab77a98241",
-     "size": 29267683
+     "code": 41,
+     "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.10.1/PoulPlan-1.10.1.apk",
+     "sha256": "23ed6cbd6a5302c1ac8e39a588588b792be5a557def7c18115e2f83e446bbb0e",
+     "size": 29270551
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.10.0/PoulPlan-1.10.0-linux-x86_64.tar.gz",
-    "sha256": "d329b19324525d44335bba113590757f71525f2534c4bd556b29518fde910993",
-    "size": 15191687
+    "url": "https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.10.1/PoulPlan-1.10.1-linux-x86_64.tar.gz",
+    "sha256": "9ac559d51d84fbd51d31b17b87f99145ddfa9aa186e1d18b7f9481c2d1c79227",
+    "size": 15192562
    }
   },
   "points": {
-   "version": "0.14.0",
-   "news": "Une tâche terminée reste visible dans l’agenda de PoulPlan, le jour où elle a été faite.",
+   "version": "0.14.1",
+   "news": "Sur Android, le poulpe aussi dans les notifications.",
    "android": [
     {
      "package": "org.poulapp.poulpoints",
-     "code": 39,
-     "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.14.0/PoulPoints-0.14.0.apk",
-     "sha256": "4170b2d475cf910241483a63d7f65efb1efc95de96e70f9432fb8bcfb344d1e1",
-     "size": 21800728
+     "code": 40,
+     "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.14.1/PoulPoints-0.14.1.apk",
+     "sha256": "146dd8609002822a22e0478ccf6293289d23c6fed4b76da5cec075541772238b",
+     "size": 21809144
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.14.0/PoulPoints-0.14.0-linux-x86_64.tar.gz",
-    "sha256": "7975377ba77a0c23e10281799365b56db5ea6216a99eea979e91787b6e0f4c46",
-    "size": 11757213
+    "url": "https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.14.1/PoulPoints-0.14.1-linux-x86_64.tar.gz",
+    "sha256": "10c96a4a9dca76ab3a7e6a9fffaa3d7e8c33233f02f6bc51692be3f347f7c75f",
+    "size": 11756643
    }
   },
   "pitance": {
@@ -74,21 +74,21 @@
    }
   },
   "picto": {
-   "version": "0.4.0",
-   "news": "Des notes partagées, à lire, écrire et dessiner à plusieurs ; au clavier, le curseur reste au milieu de l’écran.",
+   "version": "0.5.0",
+   "news": "Une notification quand quelqu’un d’autre modifie une note partagée, à couper pour tout l’appareil ou note par note.",
    "android": [
     {
      "package": "org.poulapp.poulpicto",
-     "code": 6,
-     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.4.0/PoulPicto-0.4.0.apk",
-     "sha256": "512dddc45c60e81b2a228f4f2719d1c07ae6f239f06b1ac073c5decca50a9008",
-     "size": 34460770
+     "code": 7,
+     "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.5.0/PoulPicto-0.5.0.apk",
+     "sha256": "8bf36cd276aa1134125ecf131c14e941e340bdb5edfde29774bb141a19526f1a",
+     "size": 34650131
     }
    ],
    "linux": {
-    "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.4.0/PoulPicto-0.4.0-linux-x86_64.tar.gz",
-    "sha256": "5e83960148696c526f823ea74d779d786c5ca48e791fd8c6a503a5dee1321e30",
-    "size": 18220565
+    "url": "https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.5.0/PoulPicto-0.5.0-linux-x86_64.tar.gz",
+    "sha256": "35f7144d2f1fe2b33a899b9e81c660ea15860d56531220237ae95796fa729cd6",
+    "size": 18239726
    }
   },
   "pause": {

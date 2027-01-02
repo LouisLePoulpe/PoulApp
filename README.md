@@ -13,11 +13,11 @@ applis lisent, et les fichiers des applis qui n'ont pas de dépôt public.
 <!-- versions -->
 | Appli | Version | Android | PC Linux |
 | --- | --- | --- | --- |
-| **PoulPlan** · Mon agenda | 1.10.0 | [APK](https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.10.0/PoulPlan-1.10.0.apk) (29 Mo) | [archive](https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.10.0/PoulPlan-1.10.0-linux-x86_64.tar.gz) (15 Mo) |
-| **PoulPoints** · Mes tâches | 0.14.0 | [APK](https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.14.0/PoulPoints-0.14.0.apk) (22 Mo) | [archive](https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.14.0/PoulPoints-0.14.0-linux-x86_64.tar.gz) (12 Mo) |
+| **PoulPlan** · Mon agenda | 1.10.1 | [APK](https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.10.1/PoulPlan-1.10.1.apk) (29 Mo) | [archive](https://github.com/LouisLePoulpe/Poulplan/releases/download/v1.10.1/PoulPlan-1.10.1-linux-x86_64.tar.gz) (15 Mo) |
+| **PoulPoints** · Mes tâches | 0.14.1 | [APK](https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.14.1/PoulPoints-0.14.1.apk) (22 Mo) | [archive](https://github.com/LouisLePoulpe/Poulpoints/releases/download/v0.14.1/PoulPoints-0.14.1-linux-x86_64.tar.gz) (12 Mo) |
 | **PoulPitance** · Repas et courses | 1.3.0 | [APK](https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPitance-1.3.0/PoulPitance-1.3.0.apk) (26 Mo) | [archive](https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPitance-1.3.0/PoulPitance-1.3.0-linux-x86_64.tar.gz) (14 Mo) |
 | **PoulPécule** · Mes comptes | 2.4.5 | [APK](https://github.com/LouisLePoulpe/mes-comptes/releases/download/v2.4.5/Poulpecule-2.4.5.apk) (5 Mo) | [archive](https://github.com/LouisLePoulpe/mes-comptes/releases/download/v2.4.5/PoulPecule-2.4.5-linux-x86_64.tar.gz) (2 Mo) |
-| **PoulPicto** · Mes notes | 0.4.0 | [APK](https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.4.0/PoulPicto-0.4.0.apk) (34 Mo) | [archive](https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.4.0/PoulPicto-0.4.0-linux-x86_64.tar.gz) (18 Mo) |
+| **PoulPicto** · Mes notes | 0.5.0 | [APK](https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.5.0/PoulPicto-0.5.0.apk) (35 Mo) | [archive](https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPicto-0.5.0/PoulPicto-0.5.0-linux-x86_64.tar.gz) (18 Mo) |
 | **PoulPause** · Mes limites | 4.1.2 | [APK](https://github.com/LouisLePoulpe/PoulApp/releases/download/PoulPause-4.1.2/PoulPause-4.1.2.apk) (0,4 Mo) | — |
 <!-- /versions -->
 
